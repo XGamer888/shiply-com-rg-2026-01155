@@ -1,0 +1,47 @@
+{
+  "RL481528024462": {
+    "status": "Warten auf Zahlung",
+    "statusClass": "pending",
+    "sender": "Florian Wiesenhofer, Graf-Sighard Straße 1, 83530 Schnaitsee, Deutschland",
+    "receiver": "Rupert Hütter, Wollsdorf 79, 8181 St. Ruprecht an der Raab, Österreich",
+    "price": "5.500,00 €",
+    "description": "Hersteller: Ziegler<br>Typ: Disc Master Pro 3002 Scheibenegge<br>Identifikationsnummer: 4209845<br>Baujahr: 2023<br><br>Die Maschine ist voll funktionsfähig.",
+    "address": "Rupert Hütter<br>Wollsdorf 79<br>8181 St. Ruprecht an der Raab<br>Österreich<br>Telefon: +43 660 2869149",
+    "documents": [
+      {
+        "name": "Lieferschein",
+        "url": "docs/Lieferschein.pdf"
+      },
+      {
+        "name": "Kaufvertrag",
+        "url": "docs/Kaufvertrag.pdf"
+      },
+      {
+        "name": "Rechnung",
+        "url": "docs/Rechnung.pdf"
+      },
+      {
+        "name": "AGB",
+        "url": "docs/AGB.pdf"
+      }
+    ],
+    "orderDate": "03.12.2026",
+    "deliveryDate": "09.12.2026",
+    "pickup": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    },
+    "delivery": {
+      "street": "Hegenheimer Str. 15",
+      "postal_code": "79576",
+      "city": "Weil am Rhein",
+      "country": "Deutschland",
+      "lat": "",
+      "lng": ""
+    }
+  }
+}
