@@ -1,6 +1,6 @@
 {
   "RL481528024462": {
-    "status": "Versandvorbereitung",
+    "status": "Auf dem Transportweg",
     "statusClass": "pending",
     "sender": "Florian Wiesenhofer, Graf-Sighard Straße 1, 83530 Schnaitsee, Deutschland",
     "receiver": "Rupert Hütter, Wollsdorf 79, 8181 St. Ruprecht an der Raab, Österreich",
@@ -26,12 +26,12 @@
       }
     ],
     "orderDate": "03.12.2026",
-    "deliveryDate": "09.12.2026",
+    "deliveryDate": "10.12.2026 🕟 16:30 Uhr",
     "pickup": {
-      "street": "Hegenheimer Str. 15",
-      "postal_code": "79576",
-      "city": "Weil am Rhein",
-      "country": "Deutschland",
+      "street": "Lagerstrasse 28",
+      "postal_code": "9470",
+      "city": "Buchs",
+      "country": "Schweiz",
       "lat": "",
       "lng": ""
     },
